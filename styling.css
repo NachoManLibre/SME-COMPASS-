@@ -1,250 +1,308 @@
-  
-            body
-            {
-                background-color: rgb(253, 249, 249);
-                background-image: url("skyview.jpg.jpeg");
-                background-position:top;
-                padding: px;    /* Space inside */
-                margin: 0px;     /* Space outside */
+body {
+  background-color: rgb(253, 249, 249);
+  background-image: url("skyview.jpg.jpeg");
+  background-position: top;
+  padding: px; /* Space inside */
+  margin: 0px; /* Space outside */
+}
 
+nav {
+  grid-area: menu;
+}
 
-            }
+nav a:hover {
+  background: #fff;
+  color: yellow;
+}
 
-            nav 
-            {
-                grid-area: menu;
-            }
+nav ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+}
 
-            nav a:hover 
-            {
-                background:#fff;
-                color: yellow;
-            }
+html,
+body {
+  height: 100%;
+  margin: 0px;
+}
+.greetings {
+  color: rgb(255, 255, 255);
+}
 
-                nav ul
-            {
-                list-style: none;
-                display:flex;
-                flex-wrap:wrap;
-                justify-content: flex-end;
-                gap: 8px;
-            }
+#OpeningText1 {
+  color: rgb(255, 255, 255);
+  font-style: normal;
+  font-size: 35px;
+  margin-left: 25px;
+}
 
+#OpeningSection1 {
+  background-color: rgb(29, 29, 29);
+  width: 100%;
+  padding: 2px;
+  box-sizing: border-box;
+}
 
+#topmenuoption a {
+  font-size: 20px;
+  padding: 6px;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  margin-left: 20px;
+}
 
-            html, body 
-            {
-                height:100%;
-                margin :0px;
-            }
-            .greetings
-            {
-                color:rgb(255, 255, 255);
-            }
+#topmenuoption {
+  border: 2px solid rgb(75, 74, 74); /* The border line */
+  background-color: rgb(199, 197, 193);
+  padding: 8px;
+}
 
-            #OpeningText1
-            {
-                color:rgb(255, 255, 255);
-                font-style: normal;
-                font-size: 35px;
-                margin-left:25px;
-            }
-            
-            #OpeningSection1
-            {
-                background-color:rgb(29, 29, 29);
-                width:100%;
-                padding:2px;
-                box-sizing:border-box;
-            }
+#menumessage {
+  margin-left: 20px;
+  margin-bottom: -10px;
+}
 
-            #topmenuoption a
-            {
-                font-size: 20px;
-                padding: 6px;
-                font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-                margin-left:20px;
-            }
+#SMECompassmenulogo {
+  font-size: 40px;
+}
 
-            #topmenuoption
-            {
-                border: 2px solid rgb(75, 74, 74); /* The border line */
-                background-color: rgb(199, 197, 193);
-                padding:8px;
-            }
+#pageInfo {
+  font-size: 400px;
+}
 
-            #menumessage
-            {
-                margin-left:20px;
-                margin-bottom:-10px;
-            }
+#afterLogo {
+  font-size: large;
+  color: white;
+  text-decoration: none;
+}
 
-            #SMECompassmenulogo
-            {
-                font-size:40px;
-            }
+.header-stick {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
 
-            #pageInfo
-            {
-                font-size:400px;
-            }
+.sidebar {
+  width: 149px;
+  background-color: rgb(225, 222, 222);
+  padding: 0px;
+  box-sizing: border-box;
+  border-right: 2px solid black;
+  margin: px;
+}
 
-            #afterLogo
-            {
-                font-size:large;
-                color:white;
-                text-decoration: none;
-            }
+.sidebar a {
+  font-size: 13.5px;
+  text-decoration: none;
+  color: rgb(18, 17, 17);
+  display: block;
+  border-radius: 10px;
+  padding: 2px 8px;
+  margin-top: 3px;
+  margin-left: 3px;
+}
 
-            .header-stick
-            {
-                display:flex;
-                justify-content: space-between;
-                align-items: center;
-            }
+.dashboard-border {
+  display: flex;
+  min-height: 100vh;
+}
 
-            .sidebar
-            {
-                width:149px;
-                background-color: rgb(225, 222, 222);
-                padding:0px;
-                box-sizing: border-box;
-                border-right: 2px solid black;
-                margin:px;
-            }
+.mainsection1 {
+  margin: 20px 30px;
+  background-color: rgb(218, 214, 214);
+  padding: 20px;
+  flex: 1;
+}
 
-            .sidebar a
-            {
-                font-size:13.5px;
-                text-decoration: none;
-                color:rgb(18, 17, 17);
-                display:block;
-                border-radius: 10px;
-                padding: 2px 8px;
-                margin-top:3px;
-                margin-left:3px;
-            }
+.section1 {
+  margin: 20px 30px;
+  background-color: rgb(255, 249, 249);
+  border-radius: 20px;
+  padding: 20px;
+  flex: 1;
+}
 
-            .dashboard-border
-            {
-                display:flex;
-                min-height: 100vh;
-            }
+#loginHeading {
+  text-align: center;
+  font-size: bigger;
+  font-weight: 100;
+  text-align: center;
+}
 
-            .mainsection1
-            {
-                margin:20px 30px;
-                background-color: rgb(218, 214, 214);
-                padding:20px;
-                flex:1;
-            }
+#loginInfo {
+  color: rgb(47, 47, 47);
+  font-size: smaller;
+  font-weight: 10;
+  font-style: normal;
+  text-align: center;
+}
 
-            .section1
-            {
-                margin:20px 30px;
-                background-color: rgb(255, 249, 249);
-                border-radius: 20px;
-                padding:20px;
-                flex:1;
-            }
+.formGroup input {
+  width: 100%;
+  padding: 10px;
+  font-size: 15px;
+  box-sizing: border-box;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
 
-            #loginHeading
-            {
-                text-align: center;
-                font-size: bigger;
-                font-weight:100;
-                text-align: center;
-            }
+.topMenuButtons1 {
+  display: inline-block;
+  text-decoration: none;
+  color: rgb(230, 227, 227);
+  background: rgb(18, 16, 16);
+  padding: 6px;
+  font-weight: 100;
+  border-radius: 10px;
+  transition: all 0.2s ease;
+}
 
-            #loginInfo
-            {
-                color:rgb(47, 47, 47);
-                font-size: smaller;
-                font-weight:10;
-                font-style: normal;
-                text-align: center;
-            }
+#welcomeBar {
+  background-color: rgb(30, 30, 30);
+  border-radius: 20px;
+  padding: 32px;
+}
 
+#welcomeBar div {
+  font-weight: 10;
+  font-size: 28px;
+  color: rgb(242, 232, 232);
+}
 
+#welcomeBar p {
+  color: rgb(180, 176, 176);
+  font-size: 20px;
+}
 
-            .formGroup input
-            {
-                width:100%;
-                padding:10px;
-                font-size:15px;
-                box-sizing: border-box;
-                border-radius: 5px;
-                margin-bottom: 10px;
-            }
+.loginOptions {
+  margin-top: 30px;
+}
 
-            .topMenuButtons1
-            {
-                display: inline-block;
-                text-decoration: none;
-                color: rgb(230, 227, 227);
-                background:rgb(18, 16, 16);
-                padding:6px;
-                font-weight: 100;
-                border-radius: 10px;
-                transition: all 0.2s ease;
-            }
+.loginOptions a {
+  color: black;
+  background-color: rgb(196, 194, 194);
+  text-decoration: none;
+  padding: 6px;
+  border-radius: 10px;
+  margin-right: 10px;
+  margin-left: 10px;
+}
 
-            #welcomeBar
-            {
-                background-color: rgb(30, 30, 30);
-                border-radius:20px;
-                padding:32px;
-            }
+.loginOptions a:hover {
+  background-color: grey;
+  transition: all 0.2s;
+}
 
-            #welcomeBar div
-            {
-                font-weight: 10;
-                font-size:28px;
-                color:rgb(242, 232, 232);
-            }
+.formGroup button {
+  display: block;
+  margin-bottom: 10px;
+  padding: 6px 10px;
 
-            #welcomeBar p
-            {
-                color:rgb(180, 176, 176);
-                font-size:20px;
-            }
+  border-radius: 10px;
+  color: rgb(64, 63, 63);
+  box-sizing: border-box;
+  width: 40%;
+}
 
-            .loginOptions
-            {
-                margin-top: 30px;
-            }
+.formGroup button:hover {
+  background-color: grey;
+  transition: all 0.2s;
+}
 
-            .loginOptions a
-            {
-                color:black;
-                background-color: rgb(196, 194, 194);
-                text-decoration: none;
-                padding:6px;
-                border-radius: 10px;
-                margin-right:10px;
-                margin-left:10px;
-            }
+#OpeningSection1 {
+  background-color: #29251f;
+  padding: 10px 20px;
+}
 
-            .loginOptions a:hover
-            {
-                background-color: grey;
-                transition: all 0.2s;
-            }
+.header-stick {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
 
-            .formGroup button
-            {
-                display:block;
-                margin-bottom: 10px;
-                padding:6px 10px;
-                
-                border-radius: 10px;
-                color:rgb(64, 63, 63);
-                box-sizing: border-box;
-                width:40%;
-            }
+#OpeningText1 {
+  color: white;
+  font-size: 25px;
+}
 
-            .formGroup button:hover
-            {
-                background-color: grey;
-                transition: all 0.2s;
-            }
+#afterLogo a {
+  color: white;
+  text-decoration: none;
+  background-color: #64845e;
+  padding: 10px 18px;
+  border-radius: 6px;
+}
+
+#topmenuoption {
+  background-color: #e9e5dc;
+  padding: 15px;
+  text-align: center;
+}
+
+.topMenuButtons1 {
+  text-decoration: none;
+  color: #ffffff;
+  padding: 10px 15px;
+  display: inline-block;
+}
+
+.topMenuButtons1:hover {
+  background-color: #d5dfcf;
+  border-radius: 5px;
+}
+
+.dashboard-border {
+  display: flex;
+  min-height: 600px;
+  background-color: #f5f4f0;
+}
+
+.sidebar {
+  width: 220px;
+  background-color: #e9e7df;
+  padding: 20px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  margin-bottom: 12px;
+}
+
+.sidebarButtons1 {
+  display: block;
+  text-decoration: none;
+  color: #333333;
+  padding: 12px;
+  border-radius: 6px;
+}
+
+.sidebarButtons1:hover {
+  background-color: #d5dfcf;
+}
+
+.mainsection1 {
+  flex: 1;
+  padding: 30px;
+}
+
+#welcomeBar {
+  background-color: #344635;
+  color: white;
+  padding: 45px;
+  border-radius: 12px;
+}
+
+#welcomeBar h2 {
+  font-size: 30px;
+}
+
+#welcomeBar p {
+  font-size: 16px;
+  line-height: 1.6;
+}
